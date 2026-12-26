@@ -3,7 +3,7 @@
 # 👋 Hey, I'm Vinoth!
 
 ### 🚀 ASPIRING AZURE DATA ENGINEER
-<img src="C:\Users\ELCOT\Downloads\Vinoth_ Building Reliable Data Systems.png" width="100%" alt="Vinoth Data Engineering Banner">
+<img src="https://github.com/Vinoth-data-engineering/Vinoth-data-engineering/blob/main/profile%20banner.png" width="100%" alt="Vinoth Data Engineering Banner">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C2FF&center=true&vCenter=true&width=650&lines=Azure+Data+Engineer+Fresher;SQL+%7C+Python+%7C+Azure+Data+Factory;Building+Scalable+ETL+Pipelines;Turning+Raw+Data+Into+Insights" />
 
 <img src="https://img.shields.io/badge/FOCUS-AZURE%20DATA%20ENGINEERING-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
